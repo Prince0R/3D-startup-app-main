@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetBloom - Web Development Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <div class="window-container">
+        <!-- Window Header -->
+        <div class="window-header">
+            <div class="window-controls">
+                <button class="window-control close"></button>
+                <button class="window-control minimize"></button>
+                <button class="window-control maximize"></button>
+            </div>
+            <div class="window-title">NetBloom - Web Development Services</div>
+        </div>
+        
+        <!-- Main Content -->
+        <img class="image-gradient" src="gradient.png" alt="gradient">
+        <div class="layer-blur"></div>
+        <div class="container">
+            <header>
+                <h1 data-aos="fade-down" data-aos-duration="1000" class="logo">NetBloom</h1>
+
+                <nav>
+                    <a data-aos="fade-down" data-aos-duration="1000" href="#" class="nav-link">Creator</a>
+                    <a data-aos="fal̥de-down" data-aos-duration="1000" href="#" class="nav-link">About</a>
+                    <a data-aos="fade-down" data-aos-duration="1000" href="#" class="nav-link">Contact</a>
+                </nav>
+                <button data-aos="fade-down" data-aos-duration="1000" class="btn-signin">SIGN IN</button>
+            </header>
+
+            <main>
+                <div class="content">
+                    <div data-aos="fade-zoom-in"
+                         data-aos-easing="ease-in-back"
+                         data-aos-delay="300"
+                         data-aos-offset="0" 
+                         data-aos-duration="1000" 
+                         class="tag-box">
+                        <div class="tag">INTRO &amp;</div>
+                    </div> 
+                    <h1 data-aos="fade-zoom-in"
+                        data-aos-easing="ease-in-back"
+                        data-aos-delay="300"
+                        data-aos-offset="0" 
+                        data-aos-duration="1000">
+                        Web Development Services
+                    </h1>
+                    <p data-aos="fade-zoom-in"
+                       data-aos-easing="ease-in-back"
+                       data-aos-delay="300"
+                       data-aos-offset="0" 
+                       data-aos-duration="1000" 
+                       class="description">
+                        I'm Prince Raj, a passionate web developer specializing in modern, responsive web applications. 
+                        Let's bring your digital vision to life with cutting-edge technology and creative solutions.
+                    </p>
+                    <div data-aos="fade-zoom-in"
+                         data-aos-easing="ease-in-back"
+                         data-aos-delay="300"
+                         data-aos-offset="0" 
+                         data-aos-duration="1000" 
+                         class="button">
+                        <a href="#" class="btn-get-start">Documentation &gt;</a>
+                        <a href="#" class="btn-get-doc">Get Started &gt;</a>
+                    </div>
+                </div>
+            </main>
+            <spline-viewer class="robot-3d" url="https://prod.spline.design/eX6mUi4RuU65bWpM/scene.splinecode"></spline-viewer>
+        </div>
+    </div>
+    
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.26/build/spline-viewer.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        
+        // Add window control functionality
+        document.querySelector('.window-control.close').addEventListener('click', function() {
+            window.close();
+        });
+        
+        document.querySelector('.window-control.minimize').addEventListener('click', function() {
+            // Add minimize effect
+            document.querySelector('.window-container').style.transform = 'scale(0.8)';
+            document.querySelector('.window-container').style.opacity = '0.5';
+            setTimeout(() => {
+                document.querySelector('.window-container').style.transform = 'scale(1)';
+                document.querySelector('.window-container').style.opacity = '1';
+            }, 300);
+        });
+        
+        document.querySelector('.window-control.maximize').addEventListener('click', function() {
+            // Add maximize effect
+            const container = document.querySelector('.window-container');
+            if (container.style.width === '100vw') {
+                container.style.width = '1200px';
+                container.style.height = '800px';
+                container.style.borderRadius = '20px';
+            } else {
+                container.style.width = '100vw';
+                container.style.height = '100vh';
+                container.style.borderRadius = '0';
+            }
+        });
+    </script>
+</body>
+</html>
